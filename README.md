@@ -1,4 +1,4 @@
-### 안녕하세요, 박민희입니다 👋
+<!-- ### 안녕하세요, 박민희입니다 👋
 
 **쓰는 사람의 문제에서 출발해, 실패하는 경우까지 책임지는 개발자**가 되고 싶습니다.
 화면부터 서버, DB, 결제, 배포까지 기능 하나를 끝까지 맡아서 만드는 일을 좋아합니다.
@@ -34,7 +34,7 @@
 <img src="https://img.shields.io/badge/AWS_EC2_·_RDS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
 
-<br/>
+<br/> -->
 
 <!--
 ## 📂 Projects
@@ -65,6 +65,6 @@ IoT 센서로 실내 식물 환경을 모니터링하고 제어하는 앱의 백
 <br/> 
 -->
 
-## 📫 Contact
+<!-- ## 📫 Contact
 
-<a href="mailto:minheee1@naver.com"><img src="https://img.shields.io/badge/Email-minheee1@naver.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
+<a href="mailto:minheee1@naver.com"><img src="https://img.shields.io/badge/Email-minheee1@naver.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a> -->
